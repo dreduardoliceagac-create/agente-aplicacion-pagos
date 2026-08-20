@@ -1,0 +1,18 @@
+# Credenciales y configuración local
+.env
+
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Resultados y datos operativos
+Auditoria_Aplicacion_Pagos.csv
+Reporte_Clientes_*.xlsx
+
+# Archivos del editor y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
